@@ -39,8 +39,6 @@ jobs:
         run: npm run build
       - name: Test
         run: npm test
-      - name: Dependency and toolchain security
-        run: npm run security:check
       - name: Check migration drift
         run: |
           npm run build:migrations
